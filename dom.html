@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">hello pooja</p>
+    <p id="p1">hello pooja</p>
+    <p id="p2">hello pooja</p>
+    <p id="p2">hello pooja</p>
+    <p id="p1">hello pooja</p>
+   <div class="item">hello frnd</div>
+   <div class="item">hello frnds</div>
+   <div class="class2">hai pooja</div>
+   <div class="box">how are you</div>
+   <h2>Shopping List</h2>
+  <ul>
+    <li>Apples</li>
+    <li>Bananas</li>
+    <li>Oranges</li>
+    <li>Grapes</li>
+  </ul>
+  
+   <input type="text" id="name" placeholder="Enter your name">
+   <input type="text" id="studentName" placeholder="Enter student name"> 
+   <button onclick="addBtn()">Add</button> 
+   <button onclick="removeBtn()">Remove Last</button>
+    <ul id="studentList"></ul>
+   
+</body>
+</html>
+<script>
+    let p= document.createElement('p');
+    p.innerText = "hello dom";
+    document.body.appendChild(p);
+
+
+    let div = document.querySelector('div');
+    let span = document.createElement('span');
+    span.textContent="New Text";
+    div.appendChild(span);
+
+
+    let li = document.querySelectorAll("li");
+    console.log(li.length);
+
+    let el = document.querySelector('.box');
+    el.remove();
+
+    let input = document.querySelector('#name');
+    input.value = "john";
+    console.log(input.value)
+
+
+    let ul = document.createElement('ul');
+    let i =document.createElement('li')
+    i.innerText = "item 1";
+    ul.appendChild(i);
+    document.body.appendChild(ul)
+
+
+    let items = document.querySelectorAll('.item');
+    items[0].textContent = "updated item";
+
+
+    let para = document.createElement('p');
+    para.innerHTML ="<b>Hello</b>World";
+    document.body.appendChild(para);
+
+
+
+    let de = document.createElement('div');
+    let pan = document.createElement('pan');
+    div.appendChild(pan);
+    div.removeChild(pan);
+    console.log(div.children.length);
+
+
+    document.querySelectorAll('p').forEach(el=>el.style.color ='red');
+
+
+    function addBtn(){
+        let a = document.createElement("studentlist");
+        a.innerText ="students name".value||"sateesh";
+        ul.appendChild(a);
+        
+        // document.querySelector('students name').value=' ';
+    }
+     
+    
+ function removeBtn() {
+      if (ul.lastChild) {
+        ul.removeChild(ul.lastChild);
+      }
+    }
+
+
+
+</script>
